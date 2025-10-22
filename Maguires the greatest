@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why Real Madrid Need Harry Maguire</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #003399;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+        main {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1, h2 {
+            color: #003399;
+        }
+        p {
+            margin-bottom: 15px;
+        }
+        footer {
+            text-align: center;
+            padding: 10px 0;
+            background-color: #003399;
+            color: #fff;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Why Real Madrid Need Harry Maguire</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Introduction</h2>
+            <p>Real Madrid has long been known for its attacking prowess, but recent seasons have highlighted vulnerabilities in their defensive structure. Despite having world-class talents across the pitch, the team has struggled to maintain consistency at the back. To address this, a proven, physically dominant, and tactically aware centre-back is essential. Harry Maguire, with his experience in the Premier League and on the international stage, presents a compelling solution.</p>
+        </section>
+
+        <section>
+            <h2>Defensive Challenges Facing Real Madrid</h2>
+            <p>In the 2024-25 La Liga season, Real Madrid conceded 38 goals in 38 matches, averaging 1 goal per game, and kept only 15 clean sheets, approximately 39.5% of their matches. The current 2025-26 season has seen a similar pattern, with 9 goals conceded in 9 matches and a clean sheet percentage of only 44%. These figures highlight a vulnerability to both structured attacks and transitional plays.</p>
+        </section>
+
+        <section>
+            <h2>Harry Maguire's Defensive Profile</h2>
+            <p>Harry Maguire's defensive metrics demonstrate why he could be the solution Real Madrid needs. During his time in the Premier League, he averaged 2.05 interceptions per 90 minutes and 2.92 aerial duels won per 90 minutes, placing him in the upper percentile of top centre-backs. Additionally, his 3.94 clearances per 90 minutes indicate a strong ability to neutralize threats and provide security in high-pressure situations.</p>
+        </section>
+
+        <section>
+            <h2>Why Maguire Fits Real Madrid</h2>
+            <p>Real Madrid's defensive struggles often stem from susceptibility to aerial challenges and lapses in concentration during transitions. Maguire's strengths directly address these issues. His aerial dominance, combined with positional awareness and leadership, could significantly reduce goals conceded from crosses and set-pieces. Furthermore, his experience in high-stakes matches would provide the organizational stability needed in crucial La Liga and Champions League encounters.</p>
+        </section>
+
+        <section>
+            <h2>Conclusion</h2>
+            <p>Integrating Harry Maguire into Real Madrid’s back line offers more than just defensive reinforcement; it provides a psychological and tactical boost. His presence would allow full-backs more freedom to advance, enable midfielders to press with confidence, and offer fans reassurance that the team can compete at the highest level defensively. In summary, for Real Madrid to reclaim defensive solidity and balance their attacking brilliance, acquiring Harry Maguire would be a strategic move with both immediate and long-term benefits.</p>
+        </section>
+    </main>
+    <footer>
+        &copy; 2025 Real Madrid Analysis
+    </footer>
+</body>
+</html>
